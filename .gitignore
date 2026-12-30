@@ -1,0 +1,22 @@
+# Maven
+/target/
+
+# Java outputs
+*.class
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local secrets and runtime configuration
+.env
+.env.*
+/config/db.properties
+
+# Local database exports and dumps
+*.sql.gz
+*.dump
+*.bak
